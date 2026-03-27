@@ -1,0 +1,3418 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>C# PRO — 6 Oylik To'liq Dastur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="csharp-pro.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-bracket">[</span>&nbsp;C# PRO Curriculum&nbsp;<span
+          class="logo-bracket"
+          >]</span
+        >
+      </div>
+      <div class="header-right">
+        <div class="header-stat">Davomiyligi: <span>6 oy</span></div>
+        <div class="header-stat">Jami: <span>240 soat</span></div>
+        <div class="header-stat">Daraja: <span>PRO</span></div>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div class="hero-eyebrow">Faqat C# — Hech narsa qolmaydi</div>
+      <h1>
+        C# <span class="accent">Professional</span><br />
+        <span class="dim">6 Oylik To'liq Dastur</span>
+      </h1>
+      <p class="hero-desc">
+        Til sintaksisidan tortib CLR ichki mexanizmi, multithreading,
+        reflection, source generators va 23 ta design pattern gacha — hamma
+        narsa. Kuniga 2 soat × 5 kun × 24 hafta.
+      </p>
+      <div class="hero-stats">
+        <div class="hstat">
+          <div class="hstat-num">6</div>
+          <div class="hstat-label">Oy</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">24</div>
+          <div class="hstat-label">Hafta</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">120</div>
+          <div class="hstat-label">Kun</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">240</div>
+          <div class="hstat-label">Soat</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-num">50<sup>+</sup></div>
+          <div class="hstat-label">Mavzu</div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="phase-nav">
+      <a
+        class="pnav-item active"
+        href="#m1"
+        style="--pc: var(--c1); --pc-bg: var(--c1b)"
+      >
+        <span class="pnav-num" style="--pc: var(--c1); --pc-bg: var(--c1b)"
+          >OY 1</span
+        >
+        Til Asoslari & OOP
+      </a>
+      <a
+        class="pnav-item"
+        href="#m2"
+        style="--pc: var(--c2); --pc-bg: var(--c2b)"
+      >
+        <span class="pnav-num" style="--pc: var(--c2); --pc-bg: var(--c2b)"
+          >OY 2</span
+        >
+        Generics, LINQ, Patterns
+      </a>
+      <a
+        class="pnav-item"
+        href="#m3"
+        style="--pc: var(--c3); --pc-bg: var(--c3b)"
+      >
+        <span class="pnav-num" style="--pc: var(--c3); --pc-bg: var(--c3b)"
+          >OY 3</span
+        >
+        CLR, Memory, GC, IL
+      </a>
+      <a
+        class="pnav-item"
+        href="#m4"
+        style="--pc: var(--c4); --pc-bg: var(--c4b)"
+      >
+        <span class="pnav-num" style="--pc: var(--c4); --pc-bg: var(--c4b)"
+          >OY 4</span
+        >
+        Multithreading & Async
+      </a>
+      <a
+        class="pnav-item"
+        href="#m5"
+        style="--pc: var(--c5); --pc-bg: var(--c5b)"
+      >
+        <span class="pnav-num" style="--pc: var(--c5); --pc-bg: var(--c5b)"
+          >OY 5</span
+        >
+        Reflection & Metaprogramming
+      </a>
+      <a
+        class="pnav-item"
+        href="#m6"
+        style="--pc: var(--c6); --pc-bg: var(--c6b)"
+      >
+        <span class="pnav-num" style="--pc: var(--c6); --pc-bg: var(--c6b)"
+          >OY 6</span
+        >
+        Design Patterns & Performance
+      </a>
+    </nav>
+
+    <div class="content">
+      <div class="top-legend">
+        <div class="leg">
+          <span class="leg-dot" style="background: var(--c1)"></span>1-oy:
+          Asoslar & OOP
+        </div>
+        <div class="leg">
+          <span class="leg-dot" style="background: var(--c2)"></span>2-oy:
+          Generics & LINQ
+        </div>
+        <div class="leg">
+          <span class="leg-dot" style="background: var(--c3)"></span>3-oy: CLR &
+          Memory
+        </div>
+        <div class="leg">
+          <span class="leg-dot" style="background: var(--c4)"></span>4-oy:
+          Threading
+        </div>
+        <div class="leg">
+          <span class="leg-dot" style="background: var(--c5)"></span>5-oy:
+          Metaprogramming
+        </div>
+        <div class="leg">
+          <span class="leg-dot" style="background: var(--c6)"></span>6-oy:
+          Patterns & Perf
+        </div>
+        <div class="leg-right">▶ Haftani bosing — kunlik reja ochiladi</div>
+      </div>
+
+      <!-- ═══════════════════════════════════════════════════
+     1-OY: TIL ASOSLARI + OOP MUKAMMAL
+═══════════════════════════════════════════════════ -->
+      <section
+        class="phase-block"
+        id="m1"
+        style="--pc: var(--c1); --pc-bg: var(--c1b)"
+      >
+        <div class="phase-header">
+          <div>
+            <div class="phase-label">1-OY · HAFTA 1–4 · 40 SOAT</div>
+            <div class="phase-title">
+              Til Asoslari &amp; OOP<br />Mukammal O'rganish
+            </div>
+            <div class="phase-meta">
+              <span>📅 <strong>4 hafta · 20 kun</strong></span>
+              <span>⏱ <strong>40 soat</strong></span>
+              <span
+                >🎯
+                <strong>C# tilini professional darajada bilish</strong></span
+              >
+            </div>
+            <div class="phase-chips">
+              <span class="chip hot">C# 12</span
+              ><span class="chip hot">.NET 8</span>
+              <span class="chip">Type System</span><span class="chip">OOP</span>
+              <span class="chip">SOLID</span
+              ><span class="chip">Value vs Reference</span>
+              <span class="chip">String internals</span
+              ><span class="chip">Boxing/Unboxing</span>
+              <span class="chip">Nullable</span
+              ><span class="chip">Pattern Matching</span>
+              <span class="chip">Records</span><span class="chip">Tuples</span>
+            </div>
+          </div>
+          <div class="phase-goal-box">
+            <div class="goal-label">Oy maqsadi</div>
+            <div class="goal-text">
+              C# tilining har bir konstruktsiyasini ichidan tushunish. Faqat
+              yozishni emas — nima uchun shunday ishlashini bilish.
+            </div>
+            <div class="goal-outcome">
+              <strong>Natija:</strong> Har qanday C# kodini o'qib, nima
+              bo'layotganini tushuntira olish.
+            </div>
+          </div>
+        </div>
+
+        <!-- W1 -->
+        <div class="week-block open">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 1</span>
+            <div class="week-info">
+              <div class="week-title">
+                .NET platformasi va C# Type System — chuqur
+              </div>
+              <div class="week-sub">
+                CLR kirish, Stack/Heap, Value/Reference types, Boxing
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 1</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  .NET ekotizimi, CLR, CTS, CLS — nazariya va amaliyot
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">CLR (Common Language Runtime)</span>
+                  <span class="dtag h">CTS (Common Type System)</span>
+                  <span class="dtag">CLS (Common Language Spec)</span>
+                  <span class="dtag">Managed vs Unmanaged code</span>
+                  <span class="dtag">Assembly, Module, Namespace</span>
+                  <span class="dtag">IL (Intermediate Language)</span>
+                  <span class="dtag">JIT compilation</span>
+                </div>
+                <div class="day-note">
+                  📝 IL kodini ko'rish: ildasm.exe / sharplab.io bilan Hello
+                  World ning IL kodini o'rganish
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 2</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Value Types vs Reference Types — ichki mexanizm
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Stack xotira</span>
+                  <span class="dtag h">Heap xotira</span>
+                  <span class="dtag h"
+                    >Value type (struct, int, bool, enum)</span
+                  >
+                  <span class="dtag h"
+                    >Reference type (class, string, array)</span
+                  >
+                  <span class="dtag">Copying semantics</span>
+                  <span class="dtag">null reference</span>
+                  <span class="dtag">Memory layout</span>
+                </div>
+                <div class="day-note">
+                  📝 Amaliy: Bir xil ko'rinadigan kod — value va reference bilan
+                  farqini debugger'da ko'rish
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 3</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Boxing / Unboxing — performance tuzoqlari
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Boxing nima?</span>
+                  <span class="dtag h">Unboxing nima?</span>
+                  <span class="dtag warn">Performance cost</span>
+                  <span class="dtag">object type</span>
+                  <span class="dtag">ArrayList vs List&lt;T&gt;</span>
+                  <span class="dtag">BenchmarkDotNet bilan o'lchash</span>
+                </div>
+                <div class="day-note">
+                  ⚠️ Nima uchun ArrayList eski kod — boxing/unboxing muammosi.
+                  Amaliy benchmark.
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 4</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Built-in tiplar, Type conversion, Nullable types
+                </div>
+                <div class="day-tags">
+                  <span class="dtag"
+                    >sbyte, byte, short, ushort, int, uint, long, ulong</span
+                  >
+                  <span class="dtag">float, double, decimal — farqlari</span>
+                  <span class="dtag h">Nullable&lt;T&gt; (T?)</span>
+                  <span class="dtag h">Null coalescing ?? ??=</span>
+                  <span class="dtag">Null conditional ?.</span>
+                  <span class="dtag">Implicit / Explicit conversion</span>
+                  <span class="dtag">checked / unchecked</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 5</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  String — ichki tuzilishi, Immutability, Interning
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">String immutability</span>
+                  <span class="dtag h">String interning (intern pool)</span>
+                  <span class="dtag h">StringBuilder</span>
+                  <span class="dtag"
+                    >string.IsNullOrEmpty vs IsNullOrWhiteSpace</span
+                  >
+                  <span class="dtag"
+                    >String.Format vs interpolation vs Concat</span
+                  >
+                  <span class="dtag warn">Memory allocation farqi</span>
+                  <span class="dtag">Span&lt;char&gt; kirish</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Shaxsiy Type Explorer — har tip uchun size,
+                  boxing narxi, string allocation benchmark
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- W2 -->
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 2</span>
+            <div class="week-info">
+              <div class="week-title">OOP — Mukammal va Chuqur</div>
+              <div class="week-sub">
+                Class ichki mexanizmi, Inheritance, Polymorphism, Interface,
+                Abstract
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 6</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Class anatomiyasi — konstruktor zanjiri, static, this, base
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Constructor chaining</span>
+                  <span class="dtag">static constructor</span>
+                  <span class="dtag">this() : base()</span>
+                  <span class="dtag h">Object initializer</span>
+                  <span class="dtag">required keyword (C# 11)</span>
+                  <span class="dtag">init accessor</span>
+                  <span class="dtag">Primary constructor (C# 12)</span>
+                  <span class="dtag">Finalizer ~ClassName</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 7</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Encapsulation chuqur: Property internals, Access modifiers
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Property backing field</span>
+                  <span class="dtag">get/set/init</span>
+                  <span class="dtag">private set</span>
+                  <span class="dtag h"
+                    >public, private, protected, internal, protected internal,
+                    private protected</span
+                  >
+                  <span class="dtag"
+                    >readonly field vs const vs static readonly</span
+                  >
+                  <span class="dtag">record class, record struct</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 8</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Inheritance — vtable, virtual dispatch mexanizmi
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Virtual method table (vtable)</span>
+                  <span class="dtag h">virtual / override / new (hiding)</span>
+                  <span class="dtag">sealed class / sealed override</span>
+                  <span class="dtag">abstract class</span>
+                  <span class="dtag">Object.GetType() vs typeof()</span>
+                  <span class="dtag warn">Fragile base class problem</span>
+                </div>
+                <div class="day-note">
+                  📝 vtable'ni sharplab.io da ko'rish — virtual dispatch qanday
+                  ishlaydi
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 9</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Interface — chuqur: default methods, explicit, covariance
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Interface ichki implementatsiya</span>
+                  <span class="dtag h">Explicit interface implementation</span>
+                  <span class="dtag">Default interface methods (C# 8)</span>
+                  <span class="dtag h"
+                    >Interface Covariance / Contravariance</span
+                  >
+                  <span class="dtag"
+                    >IComparable&lt;T&gt;, IEquatable&lt;T&gt;</span
+                  >
+                  <span class="dtag">ICloneable, IDisposable</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 10</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  SOLID tamoyillari — real kod bilan, anti-pattern bilan
+                  taqqoslash
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >S — Single Responsibility (noto'g'ri vs to'g'ri)</span
+                  >
+                  <span class="dtag h"
+                    >O — Open/Closed (extension methods)</span
+                  >
+                  <span class="dtag h"
+                    >L — Liskov Substitution (buzilish misoli)</span
+                  >
+                  <span class="dtag h"
+                    >I — Interface Segregation (fat interface muammosi)</span
+                  >
+                  <span class="dtag h"
+                    >D — Dependency Inversion (DI container kirish)</span
+                  >
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Bank tizimi — har bir SOLID tamoyili buzilgan
+                  versiyasi vs to'g'ri versiyasi
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- W3 -->
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 3</span>
+            <div class="week-info">
+              <div class="week-title">
+                Zamonaviy C# — Pattern Matching, Records, Tuples, Deconstruction
+              </div>
+              <div class="week-sub">
+                C# 7–12 yangiliklari, switch expressions, is/as chuqur
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 11</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Pattern Matching — barcha turlari</div>
+                <div class="day-tags">
+                  <span class="dtag h">Type pattern (is T t)</span>
+                  <span class="dtag h">switch expression</span>
+                  <span class="dtag h">Property pattern</span>
+                  <span class="dtag h">Positional pattern</span>
+                  <span class="dtag"
+                    >Relational pattern (&lt; &gt; &lt;= &gt;=)</span
+                  >
+                  <span class="dtag">Logical pattern (and, or, not)</span>
+                  <span class="dtag">List pattern (C# 11)</span>
+                  <span class="dtag">Slice pattern</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 12</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Records — value semantics, immutability, with-expressions
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">record class</span>
+                  <span class="dtag h">record struct</span>
+                  <span class="dtag h">with expression</span>
+                  <span class="dtag">Positional records</span>
+                  <span class="dtag">Equality semantics</span>
+                  <span class="dtag">Deconstruct()</span>
+                  <span class="dtag warn"
+                    >record vs struct vs class — qachon nima?</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 13</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Tuples, Deconstruction, Discards</div>
+                <div class="day-tags">
+                  <span class="dtag h">ValueTuple</span>
+                  <span class="dtag">Named tuple members</span>
+                  <span class="dtag h">Deconstruction</span>
+                  <span class="dtag">Custom Deconstruct()</span>
+                  <span class="dtag h">Discards (_)</span>
+                  <span class="dtag">System.Tuple vs ValueTuple farqi</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 14</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Exception Handling — professional darajada
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Exception hierarchy</span>
+                  <span class="dtag h">Custom Exception design</span>
+                  <span class="dtag">Exception filters (when)</span>
+                  <span class="dtag h">ExceptionDispatchInfo</span>
+                  <span class="dtag">AggregateException</span>
+                  <span class="dtag warn">Exception anti-patternlar</span>
+                  <span class="dtag">IDisposable + using pattern</span>
+                  <span class="dtag">using declaration (C# 8)</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 15</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  C# 9, 10, 11, 12 — barcha yangiliklar amaliyotda
+                </div>
+                <div class="day-tags">
+                  <span class="dtag">global using (C# 10)</span>
+                  <span class="dtag">file-scoped namespace</span>
+                  <span class="dtag h">Raw string literals (C# 11)</span>
+                  <span class="dtag h">required members (C# 11)</span>
+                  <span class="dtag h">Primary constructors (C# 12)</span>
+                  <span class="dtag">Collection expressions (C# 12)</span>
+                  <span class="dtag">Inline arrays (C# 12)</span>
+                  <span class="dtag">ref readonly parameters</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Shape Calculator — barcha yangi C#
+                  konstruktsiyalar bilan yozilgan
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- W4 -->
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 4</span>
+            <div class="week-info">
+              <div class="week-title">
+                Struct, Enum, Operator Overloading, Extension Methods
+              </div>
+              <div class="week-sub">
+                Value type design, custom operators, fluent API, 1-oy yakuniy
+                loyiha
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 16</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  struct chuqur — when to use, readonly struct, ref struct
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">struct vs class — xotira farqi</span>
+                  <span class="dtag h">readonly struct</span>
+                  <span class="dtag h">ref struct (stack-only)</span>
+                  <span class="dtag">IEquatable&lt;T&gt; struct'da</span>
+                  <span class="dtag warn">struct boxing muammosi</span>
+                  <span class="dtag"
+                    >Span&lt;T&gt; ref struct ekanligini tushunish</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 17</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Enum — flags, bitwise, custom methods
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">enum underlying type</span>
+                  <span class="dtag h">[Flags] attribute</span>
+                  <span class="dtag">Bitwise operations</span>
+                  <span class="dtag">Enum.Parse, Enum.TryParse</span>
+                  <span class="dtag">Enum.GetValues, GetNames</span>
+                  <span class="dtag">Switch exhaustiveness</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 18</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Operator Overloading, implicit/explicit conversion operators
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">operator keyword</span>
+                  <span class="dtag">Arithmetic operators</span>
+                  <span class="dtag">Comparison operators (==, !=)</span>
+                  <span class="dtag h">implicit operator</span>
+                  <span class="dtag h">explicit operator</span>
+                  <span class="dtag">checked operator (C# 11)</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 19</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Extension Methods — chuqur va Fluent API design
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Extension method syntax</span>
+                  <span class="dtag">this parameter</span>
+                  <span class="dtag h">Fluent API pattern</span>
+                  <span class="dtag">Builder pattern bilan birga</span>
+                  <span class="dtag warn">Extension method anti-pattern</span>
+                  <span class="dtag">LINQ ning extension method ekanligi</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 20</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">1-oy yakuniy loyiha taqdimoti</div>
+                <div class="day-tags">
+                  <span class="dtag h">LOYIHA TAQDIMOTI</span>
+                </div>
+                <div class="day-note project">
+                  🏆 Yakuniy loyiha: Mini ORM yozish — reflection ishlatmasdan,
+                  faqat 1-oy bilimi bilan. Class, interface, struct, operator,
+                  extension method, record — barchasi ishlatiladi. Kod review va
+                  tahlil.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════
+     2-OY: GENERICS, COLLECTIONS, LINQ, DELEGATES, EVENTS
+═══════════════════════════════════════════════════ -->
+      <section
+        class="phase-block"
+        id="m2"
+        style="--pc: var(--c2); --pc-bg: var(--c2b)"
+      >
+        <div class="phase-header">
+          <div>
+            <div class="phase-label">2-OY · HAFTA 5–8 · 40 SOAT</div>
+            <div class="phase-title">
+              Generics, Collections, LINQ,<br />Delegates, Events &amp;
+              Functional C#
+            </div>
+            <div class="phase-meta">
+              <span>📅 <strong>4 hafta · 20 kun</strong></span>
+              <span>⏱ <strong>40 soat</strong></span>
+              <span
+                >🎯 <strong>C# ning kuchli tomonlarini egallash</strong></span
+              >
+            </div>
+            <div class="phase-chips">
+              <span class="chip hot">Generics chuqur</span>
+              <span class="chip hot">IEnumerable internals</span>
+              <span class="chip hot">LINQ engine</span>
+              <span class="chip hot">Delegates</span>
+              <span class="chip hot">Func/Action/Predicate</span>
+              <span class="chip hot">Events</span>
+              <span class="chip">Closures</span>
+              <span class="chip">Iterator pattern</span>
+              <span class="chip">yield return</span>
+              <span class="chip">Lazy&lt;T&gt;</span>
+              <span class="chip">IDisposable pattern</span>
+            </div>
+          </div>
+          <div class="phase-goal-box">
+            <div class="goal-label">Oy maqsadi</div>
+            <div class="goal-text">
+              Generic va functional programming uslubini C#'da professional
+              qo'llash. LINQ ning ichki ishlashini tushunish.
+            </div>
+            <div class="goal-outcome">
+              <strong>Natija:</strong> O'z generic kutubxonasini, LINQ
+              operatorlarini va event tizimini yozish.
+            </div>
+          </div>
+        </div>
+
+        <!-- W5 -->
+        <div class="week-block open">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 5</span>
+            <div class="week-info">
+              <div class="week-title">Generics — chuqur va to'liq</div>
+              <div class="week-sub">
+                Type constraints, Variance, Generic methods, CLR generics
+                mexanizmi
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 21</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Generics nima va CLR qanday ishlaydi — reification
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Generic type reification</span>
+                  <span class="dtag"
+                    >Value type vs Reference type generics — CLR farqi</span
+                  >
+                  <span class="dtag h"
+                    >Generic class, struct, interface, method, delegate</span
+                  >
+                  <span class="dtag">default(T)</span>
+                  <span class="dtag">typeof(T) runtime</span>
+                </div>
+                <div class="day-note">
+                  📝 Java erasure vs C# reification — nima farqi? IL kodida
+                  ko'rish
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 22</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Type Constraints — barcha turlari</div>
+                <div class="day-tags">
+                  <span class="dtag h">where T : class</span>
+                  <span class="dtag h">where T : struct</span>
+                  <span class="dtag h">where T : new()</span>
+                  <span class="dtag h">where T : BaseClass</span>
+                  <span class="dtag h">where T : IInterface</span>
+                  <span class="dtag">where T : unmanaged (C# 7.3)</span>
+                  <span class="dtag">where T : notnull (C# 8)</span>
+                  <span class="dtag">Multiple constraints</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 23</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Covariance va Contravariance — in/out
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Covariance (out T)</span>
+                  <span class="dtag h">Contravariance (in T)</span>
+                  <span class="dtag">IEnumerable&lt;out T&gt;</span>
+                  <span class="dtag">IComparer&lt;in T&gt;</span>
+                  <span class="dtag">Func&lt;in T, out TResult&gt;</span>
+                  <span class="dtag warn"
+                    >Variance qoidalari va cheklovlar</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 24</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Collections chuqur — ichki mexanizm</div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >List&lt;T&gt; — dynamic array, capacity doubling</span
+                  >
+                  <span class="dtag h"
+                    >Dictionary&lt;K,V&gt; — hash table, collision
+                    handling</span
+                  >
+                  <span class="dtag h">HashSet&lt;T&gt; — set semantics</span>
+                  <span class="dtag"
+                    >SortedDictionary vs SortedList — farqi</span
+                  >
+                  <span class="dtag">LinkedList&lt;T&gt; — qachon kerak</span>
+                  <span class="dtag">Stack&lt;T&gt;, Queue&lt;T&gt;</span>
+                  <span class="dtag h">ImmutableList, ImmutableDictionary</span>
+                </div>
+                <div class="day-note">
+                  📝 Dictionary capacity va GetHashCode — collision'ni
+                  simulatsiya qilish
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 25</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">O'z generic kolleksiyani yozish</div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >IEnumerable&lt;T&gt; implement qilish</span
+                  >
+                  <span class="dtag h">ICollection&lt;T&gt;</span>
+                  <span class="dtag">IList&lt;T&gt;</span>
+                  <span class="dtag">Custom indexer</span>
+                  <span class="dtag h">GetEnumerator() manual</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: O'z generic CircularBuffer&lt;T&gt; va
+                  PriorityQueue&lt;T&gt; implementatsiyasi
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- W6 -->
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 6</span>
+            <div class="week-info">
+              <div class="week-title">
+                LINQ — Engine ichidan, Deferred Execution, Custom Operators
+              </div>
+              <div class="week-sub">
+                IEnumerable pipeline, yield return, Iterator, lazy evaluation
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 26</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  LINQ qanday ishlaydi — deferred execution, pipeline
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Deferred execution</span>
+                  <span class="dtag h"
+                    >Immediate execution (ToList, Count, First)</span
+                  >
+                  <span class="dtag h">IEnumerable&lt;T&gt; pipeline</span>
+                  <span class="dtag">Query syntax vs Method syntax</span>
+                  <span class="dtag warn">Multiple enumeration muammosi</span>
+                </div>
+                <div class="day-note">
+                  📝 Deferred execution tuzoqlarini debugger bilan ko'rish
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 27</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  yield return — Iterator pattern ichki mexanizmi
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">yield return</span>
+                  <span class="dtag h">yield break</span>
+                  <span class="dtag">State machine IL kodida</span>
+                  <span class="dtag h">IAsyncEnumerable&lt;T&gt;</span>
+                  <span class="dtag">await foreach</span>
+                  <span class="dtag">Infinite sequences</span>
+                </div>
+                <div class="day-note">
+                  📝 yield return ning IL kodida state machine'ga aylanishini
+                  ko'rish
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 28</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">LINQ operatorlari — barchasi chuqur</div>
+                <div class="day-tags">
+                  <span class="dtag h">Where, Select, SelectMany</span>
+                  <span class="dtag h">GroupBy, Join, GroupJoin</span>
+                  <span class="dtag">OrderBy, ThenBy, Reverse</span>
+                  <span class="dtag">Aggregate, Scan</span>
+                  <span class="dtag h">Zip, Chunk (C# 10)</span>
+                  <span class="dtag">DistinctBy, MinBy, MaxBy (C# 10)</span>
+                  <span class="dtag">Lookup&lt;K,V&gt;</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 29</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Custom LINQ operator yozish + LINQ performance
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Custom extension operator</span>
+                  <span class="dtag h">PLINQ (Parallel LINQ)</span>
+                  <span class="dtag">AsParallel()</span>
+                  <span class="dtag warn">PLINQ qachon sekinlashtiradi</span>
+                  <span class="dtag">EnumerableEx (MoreLINQ)</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 30</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Lazy&lt;T&gt;, Lazy initialization patterns
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Lazy&lt;T&gt;</span>
+                  <span class="dtag">LazyThreadSafetyMode</span>
+                  <span class="dtag h">Lazy singleton pattern</span>
+                  <span class="dtag">Lazy vs Func&lt;T&gt;</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: O'z mini LINQ kutubxonasi — 15 ta operator,
+                  deferred execution bilan
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- W7 -->
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 7</span>
+            <div class="week-info">
+              <div class="week-title">
+                Delegates, Events, Func/Action, Lambda, Closures
+              </div>
+              <div class="week-sub">
+                Functional programming C#'da, closure xotira muammolari
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 31</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Delegate — ichki mexanizm, multicast, invocation list
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">delegate keyword — IL'da class</span>
+                  <span class="dtag h">Multicast delegate</span>
+                  <span class="dtag">Invocation list</span>
+                  <span class="dtag h">Delegate.Combine / Remove</span>
+                  <span class="dtag">Return value in multicast</span>
+                  <span class="dtag warn">Exception in multicast chain</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 32</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Func, Action, Predicate — va Lambda expressions chuqur
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Func&lt;T, TResult&gt;</span>
+                  <span class="dtag h">Action&lt;T&gt;</span>
+                  <span class="dtag">Predicate&lt;T&gt;</span>
+                  <span class="dtag h">Lambda expression =></span>
+                  <span class="dtag h"
+                    >Lambda IL'da — compiler generated class</span
+                  >
+                  <span class="dtag">Method group conversion</span>
+                  <span class="dtag">static lambda (C# 9)</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 33</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Closures — captured variables, memory implications
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Closure nima — variable capture</span>
+                  <span class="dtag h"
+                    >Captured variable — heap'ga ko'chishi</span
+                  >
+                  <span class="dtag warn">for loop closure bug</span>
+                  <span class="dtag h">Closure va GC</span>
+                  <span class="dtag">Static lambda — no closure</span>
+                </div>
+                <div class="day-note">
+                  ⚠️ Klassik bug: for loop'da lambda — nima noto'g'ri? IL'da
+                  tekshirish.
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 34</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Events — event keyword, EventHandler, thread-safety
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">event keyword — IL'da</span>
+                  <span class="dtag h">EventHandler&lt;TEventArgs&gt;</span>
+                  <span class="dtag">Custom EventArgs</span>
+                  <span class="dtag h">+=, -= thread-safety muammosi</span>
+                  <span class="dtag">Null check pattern (?.Invoke)</span>
+                  <span class="dtag">WeakReference event (memory leak)</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 35</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Functional programming patterns C#'da
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Pure functions</span>
+                  <span class="dtag">Immutability</span>
+                  <span class="dtag h">Higher-order functions</span>
+                  <span class="dtag">Currying va partial application</span>
+                  <span class="dtag">Memoization</span>
+                  <span class="dtag">Maybe/Option pattern</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Event-driven order processing tizimi —
+                  WeakEvent, thread-safe events, multicast chain
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- W8 -->
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 8</span>
+            <div class="week-info">
+              <div class="week-title">
+                File I/O, Serialization, Dependency Injection, 2-oy loyiha
+              </div>
+              <div class="week-sub">
+                Stream API, JSON/XML/Binary, DI Container — manual
+                implementatsiya
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 36</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Stream API — chuqur: BufferedStream, MemoryStream, PipeReader
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Stream hierarchy</span>
+                  <span class="dtag"
+                    >FileStream, MemoryStream, NetworkStream</span
+                  >
+                  <span class="dtag h">BufferedStream</span>
+                  <span class="dtag h"
+                    >PipeReader / PipeWriter (System.IO.Pipelines)</span
+                  >
+                  <span class="dtag">StreamReader / StreamWriter</span>
+                  <span class="dtag">BinaryReader / BinaryWriter</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 37</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Serialization — JSON chuqur, XML, Binary, MessagePack
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >System.Text.Json — source generation</span
+                  >
+                  <span class="dtag">JsonConverter custom</span>
+                  <span class="dtag">Newtonsoft.Json farqi</span>
+                  <span class="dtag h"
+                    >XmlSerializer, DataContractSerializer</span
+                  >
+                  <span class="dtag h">MessagePack</span>
+                  <span class="dtag">Protobuf-net</span>
+                  <span class="dtag warn">Performance taqqoslama</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 38</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Dependency Injection — manual yozish, container ichki mexanizm
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">DI container nima — o'zi yozish</span>
+                  <span class="dtag h">Transient, Scoped, Singleton</span>
+                  <span class="dtag warn">Captive dependency muammosi</span>
+                  <span class="dtag"
+                    >Microsoft.Extensions.DI ichki mexanizm</span
+                  >
+                  <span class="dtag">ServiceLocator anti-pattern</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 39</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Configuration, Options pattern, IConfiguration
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">IConfiguration</span>
+                  <span class="dtag h">Options pattern</span>
+                  <span class="day-tags"
+                    ><span class="dtag"
+                      >IOptions, IOptionsSnapshot, IOptionsMonitor</span
+                    ></span
+                  >
+                  <span class="dtag">appsettings.json, env variables</span>
+                  <span class="dtag">Validation of options</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 40</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">2-oy yakuniy loyiha taqdimoti</div>
+                <div class="day-tags">
+                  <span class="dtag h">LOYIHA TAQDIMOTI</span>
+                </div>
+                <div class="day-note project">
+                  🏆 Yakuniy loyiha: O'z kichik DI Container + mini LINQ
+                  kutubxonasi + Event Bus tizimi — barchasi generic, type-safe,
+                  documented
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════
+     3-OY: CLR INTERNALS, MEMORY, GC, IL/JIT
+═══════════════════════════════════════════════════ -->
+      <section
+        class="phase-block"
+        id="m3"
+        style="--pc: var(--c3); --pc-bg: var(--c3b)"
+      >
+        <div class="phase-header">
+          <div>
+            <div class="phase-label">3-OY · HAFTA 9–12 · 40 SOAT</div>
+            <div class="phase-title">
+              CLR Internals, Memory Management,<br />Garbage Collector &amp;
+              IL/JIT
+            </div>
+            <div class="phase-meta">
+              <span>📅 <strong>4 hafta · 20 kun</strong></span>
+              <span>⏱ <strong>40 soat</strong></span>
+              <span
+                >🎯 <strong>Til ichidan tushunish — Senior daraja</strong></span
+              >
+            </div>
+            <div class="phase-chips">
+              <span class="chip hot">GC Generation 0/1/2</span>
+              <span class="chip hot">LOH (Large Object Heap)</span>
+              <span class="chip hot">Finalization queue</span>
+              <span class="chip hot">IDisposable pattern</span>
+              <span class="chip hot">Span&lt;T&gt; / Memory&lt;T&gt;</span>
+              <span class="chip hot">stackalloc</span>
+              <span class="chip hot">unsafe code</span>
+              <span class="chip">IL opcodes</span>
+              <span class="chip">JIT optimizations</span>
+              <span class="chip">AOT compilation</span>
+              <span class="chip">ArrayPool&lt;T&gt;</span>
+              <span class="chip">MemoryPool&lt;T&gt;</span>
+            </div>
+          </div>
+          <div class="phase-goal-box">
+            <div class="goal-label">Oy maqsadi</div>
+            <div class="goal-text">
+              CLR ning ichki mexanizmini tushunish. Memory leak topish, GC
+              pressure kamaytirish, IL kodni o'qiy olish.
+            </div>
+            <div class="goal-outcome">
+              <strong>Natija:</strong> dotnet-trace, dotnet-dump, PerfView bilan
+              real performance muammolarni hal qilish.
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block open">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 9</span>
+            <div class="week-info">
+              <div class="week-title">Garbage Collector — chuqur mexanizm</div>
+              <div class="week-sub">
+                Generation 0/1/2, LOH, Finalization, GC modes, tuning
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 41</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  GC generational model — Gen0, Gen1, Gen2
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Generation 0 (short-lived)</span>
+                  <span class="dtag h">Generation 1 (medium)</span>
+                  <span class="dtag h">Generation 2 (long-lived)</span>
+                  <span class="dtag h">LOH (Large Object Heap, 85KB+)</span>
+                  <span class="dtag">Promotion mexanizmi</span>
+                  <span class="dtag">GC roots</span>
+                  <span class="dtag">Mark and Sweep</span>
+                  <span class="dtag">Compaction</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 42</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Finalization, SafeHandle, GC.Collect anti-pattern
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Finalizer (~ClassName)</span>
+                  <span class="dtag h">Finalization queue</span>
+                  <span class="dtag h">F-reachable queue</span>
+                  <span class="dtag h">SafeHandle</span>
+                  <span class="dtag warn">GC.Collect() anti-pattern</span>
+                  <span class="dtag">GC.SuppressFinalize()</span>
+                  <span class="dtag">Resurrection</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 43</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  IDisposable — to'liq Dispose pattern
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >Dispose pattern (managed + unmanaged)</span
+                  >
+                  <span class="dtag h"
+                    >using statement / using declaration</span
+                  >
+                  <span class="dtag">IAsyncDisposable</span>
+                  <span class="dtag h">Dispose va Finalizer birga</span>
+                  <span class="dtag warn"
+                    >Dispose'dan keyin ishlatish — ObjectDisposedException</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 44</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  GC modes, Server GC, Workstation GC, GC tuning
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Workstation GC</span>
+                  <span class="dtag h">Server GC</span>
+                  <span class="dtag">Background GC</span>
+                  <span class="dtag">Concurrent GC</span>
+                  <span class="dtag">GCSettings.LatencyMode</span>
+                  <span class="dtag">runtimeconfig.json GC tuning</span>
+                  <span class="dtag">GC.GetTotalMemory()</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 45</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  WeakReference, ConditionalWeakTable, Memory diagnostics
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">WeakReference&lt;T&gt;</span>
+                  <span class="dtag">ConditionalWeakTable</span>
+                  <span class="dtag h">dotnet-counters</span>
+                  <span class="dtag h">dotnet-dump analyze</span>
+                  <span class="dtag">Memory leak topish amaliyoti</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Memory leak'li dastur → topish → tuzatish →
+                  GC pressure kamaytirish
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 10</span>
+            <div class="week-info">
+              <div class="week-title">
+                Span&lt;T&gt;, Memory&lt;T&gt;, ArrayPool, stackalloc, unsafe
+              </div>
+              <div class="week-sub">
+                Zero-allocation programming, high-performance C#
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 46</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Span&lt;T&gt; — ref struct, stack-only, slicing
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Span&lt;T&gt; nima — ref struct</span>
+                  <span class="dtag h">ReadOnlySpan&lt;T&gt;</span>
+                  <span class="dtag">Array, string, stackalloc dan Span</span>
+                  <span class="dtag h">Slicing — zero allocation</span>
+                  <span class="dtag warn"
+                    >Span cheklovlari — heap'da saqlash mumkin emas</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 47</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Memory&lt;T&gt;, MemoryPool, IMemoryOwner
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >Memory&lt;T&gt; — heap'da saqlanadi</span
+                  >
+                  <span class="dtag h">MemoryPool&lt;T&gt;</span>
+                  <span class="dtag">IMemoryOwner&lt;T&gt;</span>
+                  <span class="dtag">Memory.Span property</span>
+                  <span class="dtag">Async bilan Memory&lt;T&gt;</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 48</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  ArrayPool&lt;T&gt; — object pooling, zero allocation
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">ArrayPool&lt;T&gt;.Shared</span>
+                  <span class="dtag h">Rent / Return</span>
+                  <span class="dtag warn">Return qilmaslik — memory leak</span>
+                  <span class="dtag">MemoryPool vs ArrayPool</span>
+                  <span class="dtag"
+                    >ObjectPool&lt;T&gt; (Microsoft.Extensions)</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 49</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  stackalloc — stack allocation, fixed buffers
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">stackalloc int[]</span>
+                  <span class="dtag">stackalloc + Span&lt;T&gt;</span>
+                  <span class="dtag h">fixed keyword</span>
+                  <span class="dtag">Inline arrays (C# 12)</span>
+                  <span class="dtag warn">Stack overflow xavfi</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 50</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  unsafe kod — pointers, pinning, P/Invoke kirish
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">unsafe keyword</span>
+                  <span class="dtag h">Pointer sintaksisi (*T, &amp;var)</span>
+                  <span class="dtag">fixed statement (pinning)</span>
+                  <span class="dtag">sizeof() operator</span>
+                  <span class="dtag h">P/Invoke kirish</span>
+                  <span class="dtag">Unmanaged constraint</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: High-performance string parser —
+                  Span&lt;T&gt; + ArrayPool, allocation benchmark bilan
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 11</span>
+            <div class="week-info">
+              <div class="week-title">
+                IL Kodi, JIT Kompilatsiya, AOT, Tiered Compilation
+              </div>
+              <div class="week-sub">
+                CIL opcodes, JIT optimizatsiyalar, NativeAOT, R2R
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 51</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  IL (CIL) — kodni o'qish va tushunish
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >CIL opcodes — ldarg, ldloc, call, callvirt, ret</span
+                  >
+                  <span class="dtag">sharplab.io bilan ishlash</span>
+                  <span class="dtag">ildasm / ilspy</span>
+                  <span class="dtag h">Stack-based VM</span>
+                  <span class="dtag">Virtual vs non-virtual call IL'da</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 52</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  JIT kompilatsiya, tiered compilation, PGO
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">JIT tier 0 va tier 1</span>
+                  <span class="dtag h">Tiered Compilation</span>
+                  <span class="dtag h">PGO (Profile-Guided Optimization)</span>
+                  <span class="dtag">Dynamic PGO (.NET 6+)</span>
+                  <span class="dtag">JIT inlining</span>
+                  <span class="dtag">Loop unrolling</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 53</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  JIT optimizatsiyalar — nima uchun kod tezlashadi
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Method inlining</span>
+                  <span class="dtag">Bounds check elimination</span>
+                  <span class="dtag h">Dead code elimination</span>
+                  <span class="dtag">Constant folding</span>
+                  <span class="dtag h">SIMD / vectorization</span>
+                  <span class="dtag"
+                    >[MethodImpl(MethodImplOptions.AggressiveInlining)]</span
+                  >
+                  <span class="dtag">[MethodImpl(NoInlining)]</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 54</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  ReadyToRun (R2R), NativeAOT, Trimming
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">ReadyToRun compilation</span>
+                  <span class="dtag h">NativeAOT (.NET 7+)</span>
+                  <span class="dtag">PublishAot=true</span>
+                  <span class="dtag h">IL Trimming</span>
+                  <span class="dtag">Reflection + Trimming muammosi</span>
+                  <span class="dtag">Single file publish</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 55</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Performance diagnostics tools — professional amaliyot
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">BenchmarkDotNet — to'liq</span>
+                  <span class="dtag h">dotnet-trace</span>
+                  <span class="dtag">dotnet-counters</span>
+                  <span class="dtag h">PerfView</span>
+                  <span class="dtag">Visual Studio Profiler</span>
+                  <span class="dtag">JetBrains dotMemory / dotTrace</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Bir algoritmni 5 xil usulda yozish — har
+                  birining JIT'dagi farqini benchmark bilan ko'rsatish
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 12</span>
+            <div class="week-info">
+              <div class="week-title">
+                SIMD, Intrinsics, Vectorization, 3-oy yakuniy loyiha
+              </div>
+              <div class="week-sub">
+                System.Runtime.Intrinsics, Vector&lt;T&gt;, hardware
+                acceleration
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 56</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  SIMD — Single Instruction Multiple Data
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Vector&lt;T&gt; (System.Numerics)</span>
+                  <span class="dtag h">Vector128, Vector256, Vector512</span>
+                  <span class="dtag">SSE, AVX, AVX-512</span>
+                  <span class="dtag">Hardware.IsSupported</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 57</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  System.Runtime.Intrinsics — hardware intrinsics
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Sse2, Avx2, AdvSimd</span>
+                  <span class="dtag">Cross-platform intrinsics</span>
+                  <span class="dtag">Vectorized string search</span>
+                  <span class="dtag warn">Fallback path muhimligi</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 58</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Unmanaged interop, P/Invoke, COM Interop
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">P/Invoke (DllImport)</span>
+                  <span class="dtag">LibraryImport (C# 11)</span>
+                  <span class="dtag">Marshaling</span>
+                  <span class="dtag">COM Interop</span>
+                  <span class="dtag">Native memory — NativeMemory</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 59</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  3-oy yig'indi: CLR, Memory, GC — katta takrorlash
+                </div>
+                <div class="day-tags">
+                  <span class="dtag">Barcha mavzular bo'yicha savol-javob</span>
+                  <span class="dtag">Real production muammolarni tahlil</span>
+                  <span class="dtag">Memory dump tahlil amaliyoti</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 60</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">3-oy yakuniy loyiha taqdimoti</div>
+                <div class="day-tags">
+                  <span class="dtag h">LOYIHA TAQDIMOTI</span>
+                </div>
+                <div class="day-note project">
+                  🏆 Yakuniy loyiha: High-performance CSV parser —
+                  Span&lt;T&gt;, ArrayPool, vectorized search, BenchmarkDotNet
+                  bilan standart kutubxona bilan taqqoslash. Memory allocation
+                  sifir bo'lishi shart.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="phase-block"
+        id="m4"
+        style="--pc: var(--c4); --pc-bg: var(--c4b)"
+      >
+        <div class="phase-header">
+          <div>
+            <div class="phase-label">4-OY · HAFTA 13–16 · 40 SOAT</div>
+            <div class="phase-title">
+              Multithreading, TPL, async/await<br />Chuqur Mexanizmi
+            </div>
+            <div class="phase-meta">
+              <span>📅 <strong>4 hafta · 20 kun</strong></span>
+              <span>⏱ <strong>40 soat</strong></span>
+              <span
+                >🎯
+                <strong>Concurrent va parallel dasturlash ustasi</strong></span
+              >
+            </div>
+            <div class="phase-chips">
+              <span class="chip hot">Thread internals</span>
+              <span class="chip hot">ThreadPool</span>
+              <span class="chip hot">lock / Monitor / Mutex</span>
+              <span class="chip hot">Interlocked</span>
+              <span class="chip hot">SemaphoreSlim</span>
+              <span class="chip hot">ReaderWriterLockSlim</span>
+              <span class="chip hot">Task / ValueTask</span>
+              <span class="chip hot">async state machine IL</span>
+              <span class="chip hot">CancellationToken</span>
+              <span class="chip hot">Channel&lt;T&gt;</span>
+              <span class="chip hot">Dataflow (TPL)</span>
+              <span class="chip">Deadlock detection</span>
+              <span class="chip">Race condition</span>
+              <span class="chip">Memory model</span>
+              <span class="chip">volatile keyword</span>
+            </div>
+          </div>
+          <div class="phase-goal-box">
+            <div class="goal-label">Oy maqsadi</div>
+            <div class="goal-text">
+              Multithreading va async programmingi chuqur tushunish. Deadlock,
+              race condition, memory model muammolarini topish va hal qilish.
+            </div>
+            <div class="goal-outcome">
+              <strong>Natija:</strong> Thread-safe, high-concurrency tizimlari
+              yoza olish. async/await IL'da qanday state machine'ga aylanishini
+              tushuntirish.
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block open">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 13</span>
+            <div class="week-info">
+              <div class="week-title">
+                Thread — ichki mexanizm, synchronization primitives
+              </div>
+              <div class="week-sub">
+                Thread lifecycle, lock, Monitor, Mutex, Semaphore, Interlocked
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 61</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Thread nima — OS thread, CLR thread, Thread pool
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Thread class</span>
+                  <span class="dtag"
+                    >Thread.Start, Join, Sleep, Abort (deprecated)</span
+                  >
+                  <span class="dtag h">ThreadPool</span>
+                  <span class="dtag h"
+                    >Thread vs ThreadPool — qachon nima?</span
+                  >
+                  <span class="dtag">Foreground vs Background thread</span>
+                  <span class="dtag">Thread.CurrentThread</span>
+                  <span class="dtag"
+                    >Thread local storage (ThreadLocal&lt;T&gt;)</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 62</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Race condition, Critical section, lock keyword
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Race condition — simulatsiya</span>
+                  <span class="dtag h">lock keyword (Monitor.Enter/Exit)</span>
+                  <span class="dtag h">Monitor.TryEnter</span>
+                  <span class="dtag warn">Deadlock — klassik misol</span>
+                  <span class="dtag warn"
+                    >lock object bo'lishi shart emasligi</span
+                  >
+                  <span class="dtag">lock(this) — nima uchun xato</span>
+                </div>
+                <div class="day-note">
+                  ⚠️ Deadlock'ni intentional yasash va topish — Thread.Sleep
+                  bilan simulatsiya
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 63</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Mutex, Semaphore, SemaphoreSlim, ManualResetEvent
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Mutex (cross-process)</span>
+                  <span class="dtag h">SemaphoreSlim (in-process, async)</span>
+                  <span class="dtag">ManualResetEventSlim</span>
+                  <span class="dtag">AutoResetEvent</span>
+                  <span class="dtag h">CountdownEvent</span>
+                  <span class="dtag">Barrier</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 64</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Interlocked, ReaderWriterLockSlim, SpinLock, SpinWait
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >Interlocked.Increment/Decrement/Add/Exchange/CompareExchange</span
+                  >
+                  <span class="dtag h">ReaderWriterLockSlim</span>
+                  <span class="dtag">SpinLock — qachon foydali</span>
+                  <span class="dtag">SpinWait</span>
+                  <span class="dtag warn"
+                    >Spinning vs blocking — qachon nima?</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 65</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  volatile, Memory model, Interlocked — chuqur
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">volatile keyword</span>
+                  <span class="dtag h">.NET Memory Model</span>
+                  <span class="dtag"
+                    >Memory barriers (Thread.MemoryBarrier)</span
+                  >
+                  <span class="dtag"
+                    >Lazy initialization patterns — thread-safe</span
+                  >
+                  <span class="dtag">Double-checked locking</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Thread-safe producer-consumer queue — lock,
+                  SemaphoreSlim, va lock-free versiyalari benchmark bilan
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 14</span>
+            <div class="week-info">
+              <div class="week-title">Task, TPL, Parallel — chuqur</div>
+              <div class="week-sub">
+                Task scheduler, Parallel.For, PLINQ, ConcurrentCollections
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 66</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Task — ichki mexanizm, TaskScheduler, continuations
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Task vs Thread</span>
+                  <span class="dtag h">TaskScheduler</span>
+                  <span class="dtag h">Task.ContinueWith</span>
+                  <span class="dtag">TaskCreationOptions</span>
+                  <span class="dtag">Task.Run vs Task.Factory.StartNew</span>
+                  <span class="dtag">Unwrapping nested Task</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 67</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Task combinators — WhenAll, WhenAny, WhenEach
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Task.WhenAll</span>
+                  <span class="dtag h">Task.WhenAny</span>
+                  <span class="dtag">Task.WhenEach (C# 13)</span>
+                  <span class="dtag h">AggregateException</span>
+                  <span class="dtag">Task.Delay vs Thread.Sleep</span>
+                  <span class="dtag">TaskCompletionSource&lt;T&gt;</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 68</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Parallel.For, Parallel.ForEach, Parallel.ForEachAsync
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Parallel.For</span>
+                  <span class="dtag h">Parallel.ForEach</span>
+                  <span class="dtag"
+                    >ParallelOptions — MaxDegreeOfParallelism</span
+                  >
+                  <span class="dtag h">Parallel.ForEachAsync (.NET 6)</span>
+                  <span class="dtag warn"
+                    >Parallel overhead — kichik ishlar uchun sekin</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 69</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Concurrent Collections — thread-safe to'plamlar
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">ConcurrentDictionary&lt;K,V&gt;</span>
+                  <span class="dtag h">ConcurrentQueue&lt;T&gt;</span>
+                  <span class="dtag"
+                    >ConcurrentStack&lt;T&gt;, ConcurrentBag&lt;T&gt;</span
+                  >
+                  <span class="dtag h">BlockingCollection&lt;T&gt;</span>
+                  <span class="dtag">ImmutableCollections</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 70</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  TPL Dataflow — pipeline va actor model
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">ActionBlock&lt;T&gt;</span>
+                  <span class="dtag h">TransformBlock&lt;TIn, TOut&gt;</span>
+                  <span class="dtag">BufferBlock&lt;T&gt;</span>
+                  <span class="dtag">LinkTo, Completion propagation</span>
+                  <span class="dtag h">Pipeline pattern bilan Dataflow</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Image processing pipeline — Dataflow bilan, 4
+                  bosqich: Load → Resize → Filter → Save
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 15</span>
+            <div class="week-info">
+              <div class="week-title">
+                async/await — IL State Machine, SynchronizationContext,
+                ConfigureAwait
+              </div>
+              <div class="week-sub">
+                Async internals, deadlock, ValueTask, IAsyncEnumerable
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 71</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  async/await IL'da — state machine anatomiyasi
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Compiler generated state machine</span>
+                  <span class="dtag h">IAsyncStateMachine</span>
+                  <span class="dtag">MoveNext() method</span>
+                  <span class="dtag">sharplab.io'da async kodni ko'rish</span>
+                  <span class="dtag">Awaiter pattern — GetAwaiter()</span>
+                  <span class="dtag">Custom awaitable</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 72</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  SynchronizationContext — ASP.NET, WPF, WinForms farqi
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">SynchronizationContext nima</span>
+                  <span class="dtag h">ConfigureAwait(false)</span>
+                  <span class="dtag warn"
+                    >ASP.NET Classic deadlock — klassik</span
+                  >
+                  <span class="dtag">ASP.NET Core — context yo'q</span>
+                  <span class="dtag">UI thread deadlock (WPF/WinForms)</span>
+                </div>
+                <div class="day-note">
+                  ⚠️ .Result va .Wait() — nima uchun deadlock bo'ladi? Amaliy
+                  simulatsiya.
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 73</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  ValueTask — qachon Task o'rniga ishlatish
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >ValueTask vs Task — allocation farqi</span
+                  >
+                  <span class="dtag h">IValueTaskSource</span>
+                  <span class="dtag warn"
+                    >ValueTask anti-pattern — bir marta await</span
+                  >
+                  <span class="dtag">PoolingAsyncValueTaskMethodBuilder</span>
+                  <span class="dtag">BenchmarkDotNet bilan taqqoslash</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 74</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  CancellationToken — chuqur va to'g'ri ishlatish
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">CancellationTokenSource</span>
+                  <span class="dtag h">CancellationToken.Register</span>
+                  <span class="dtag">Linked tokens</span>
+                  <span class="dtag">OperationCanceledException</span>
+                  <span class="dtag h">Timeout bilan CancellationToken</span>
+                  <span class="dtag">CancellationToken.None vs default</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 75</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  IAsyncEnumerable, Channel&lt;T&gt;, AsyncLocal&lt;T&gt;
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">IAsyncEnumerable&lt;T&gt;</span>
+                  <span class="dtag">await foreach</span>
+                  <span class="dtag h"
+                    >Channel&lt;T&gt; — producer/consumer</span
+                  >
+                  <span class="dtag"
+                    >Channel.CreateUnbounded / CreateBounded</span
+                  >
+                  <span class="dtag h">AsyncLocal&lt;T&gt;</span>
+                  <span class="dtag">ExecutionContext</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Real-time data stream processor —
+                  Channel&lt;T&gt; + IAsyncEnumerable + CancellationToken
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 16</span>
+            <div class="week-info">
+              <div class="week-title">
+                Lock-free programming, Rx.NET, 4-oy yakuniy loyiha
+              </div>
+              <div class="week-sub">
+                Atomics, CAS, Reactive Extensions, Observer pattern pro
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 76</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Lock-free programming — CAS (Compare-And-Swap)
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Interlocked.CompareExchange</span>
+                  <span class="dtag h">CAS loop pattern</span>
+                  <span class="dtag warn">ABA muammosi</span>
+                  <span class="dtag">Lock-free stack implementatsiyasi</span>
+                  <span class="dtag"
+                    >lock-free vs lock-based — qachon nima?</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 77</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Reactive Extensions (Rx.NET) — observable streams
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >IObservable&lt;T&gt; / IObserver&lt;T&gt;</span
+                  >
+                  <span class="dtag h"
+                    >Observable.Create, FromEvent, Interval</span
+                  >
+                  <span class="dtag">Subject&lt;T&gt;, BehaviorSubject</span>
+                  <span class="dtag">Where, Select, Throttle, Debounce</span>
+                  <span class="dtag">Merge, Zip, CombineLatest</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 78</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Thread diagnostics — deadlock topish, thread dump
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">dotnet-trace threading</span>
+                  <span class="dtag">Visual Studio Threads window</span>
+                  <span class="dtag">Deadlock detection tools</span>
+                  <span class="dtag">Thread contention profiling</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 79</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  4-oy yig'indi — barcha threading mavzular takrorlash
+                </div>
+                <div class="day-tags">
+                  <span class="dtag"
+                    >Deadlock, Race condition, Livelock — farqlari</span
+                  >
+                  <span class="dtag"
+                    >async/await, Task, Thread — qachon nima?</span
+                  >
+                  <span class="dtag">Interview savollari: threading</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 80</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">4-oy yakuniy loyiha taqdimoti</div>
+                <div class="day-tags">
+                  <span class="dtag h">LOYIHA TAQDIMOTI</span>
+                </div>
+                <div class="day-note project">
+                  🏆 Yakuniy loyiha: Multi-threaded web crawler —
+                  Channel&lt;T&gt;, SemaphoreSlim (max 10 concurrent),
+                  CancellationToken, Rx.NET progress stream, BenchmarkDotNet
+                  bilan sinov
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════
+     5-OY: REFLECTION, ATTRIBUTES, EXPRESSION TREES, SOURCE GENERATORS
+═══════════════════════════════════════════════════ -->
+      <section
+        class="phase-block"
+        id="m5"
+        style="--pc: var(--c5); --pc-bg: var(--c5b)"
+      >
+        <div class="phase-header">
+          <div>
+            <div class="phase-label">5-OY · HAFTA 17–20 · 40 SOAT</div>
+            <div class="phase-title">
+              Reflection, Attributes,<br />Expression Trees &amp;
+              Metaprogramming
+            </div>
+            <div class="phase-meta">
+              <span>📅 <strong>4 hafta · 20 kun</strong></span>
+              <span>⏱ <strong>40 soat</strong></span>
+              <span>🎯 <strong>Framework darajasida kod yozish</strong></span>
+            </div>
+            <div class="phase-chips">
+              <span class="chip hot">Reflection API</span>
+              <span class="chip hot">Custom Attributes</span>
+              <span class="chip hot">Expression Trees</span>
+              <span class="chip hot">IL Emit (Reflection.Emit)</span>
+              <span class="chip hot">Source Generators</span>
+              <span class="chip hot">Roslyn API</span>
+              <span class="chip hot">Dynamic — DLR</span>
+              <span class="chip">CodeDom</span>
+              <span class="chip">T4 Templates</span>
+              <span class="chip">AOP (Aspect-Oriented)</span>
+            </div>
+          </div>
+          <div class="phase-goal-box">
+            <div class="goal-label">Oy maqsadi</div>
+            <div class="goal-text">
+              Framework va kutubxona darajasida kod yozish. Runtime'da kod
+              generatsiya qilish, compile-time source generation.
+            </div>
+            <div class="goal-outcome">
+              <strong>Natija:</strong> O'z mini ORM, validation framework yoki
+              serializer yozish — reflection va source generators bilan.
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block open">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 17</span>
+            <div class="week-info">
+              <div class="week-title">Reflection — to'liq API</div>
+              <div class="week-sub">
+                Type, MethodInfo, PropertyInfo, dynamic invocation, performance
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 81</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Type class — Reflection asosi</div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >typeof() vs GetType() vs Type.GetType()</span
+                  >
+                  <span class="dtag h">Assembly, Module, Type hierarchy</span>
+                  <span class="dtag"
+                    >Type.GetProperties, GetMethods, GetFields</span
+                  >
+                  <span class="dtag">BindingFlags</span>
+                  <span class="dtag">IsAssignableTo, IsSubclassOf</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 82</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Dynamic invocation — MethodInfo.Invoke, PropertyInfo.GetValue
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">MethodInfo.Invoke</span>
+                  <span class="dtag h">PropertyInfo.GetValue / SetValue</span>
+                  <span class="dtag">ConstructorInfo.Invoke</span>
+                  <span class="dtag">Activator.CreateInstance</span>
+                  <span class="dtag warn">Reflection performance cost</span>
+                  <span class="dtag h"
+                    >Delegate.CreateDelegate — fast invoke</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 83</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Custom Attributes — yaratish va o'qish
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Attribute base class</span>
+                  <span class="dtag h">[AttributeUsage]</span>
+                  <span class="dtag">GetCustomAttributes, IsDefined</span>
+                  <span class="dtag h">Validation attribute yaratish</span>
+                  <span class="dtag">Assembly-level attributes</span>
+                  <span class="dtag"
+                    >CallerMemberName, CallerFilePath, CallerLineNumber</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 84</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Reflection + Caching — production-ready pattern
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">ConcurrentDictionary caching</span>
+                  <span class="dtag h"
+                    >Compiled expressions — fast reflection</span
+                  >
+                  <span class="dtag">TypeDescriptor</span>
+                  <span class="dtag warn"
+                    >Reflection.NullabilityInfo (C# 11)</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 85</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">dynamic keyword, DLR, ExpandoObject</div>
+                <div class="day-tags">
+                  <span class="dtag h">dynamic keyword — DLR</span>
+                  <span class="dtag">ExpandoObject</span>
+                  <span class="dtag h">IDynamicMetaObjectProvider</span>
+                  <span class="dtag">DynamicObject — override</span>
+                  <span class="dtag warn"
+                    >dynamic performance — nima uchun sekin</span
+                  >
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Reflection bilan mini AutoMapper —
+                  PropertyInfo caching, compiled delegates
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 18</span>
+            <div class="week-info">
+              <div class="week-title">
+                Expression Trees — runtime AST, dynamic query building
+              </div>
+              <div class="week-sub">
+                Expression&lt;Func&lt;T&gt;&gt;, ExpressionVisitor, IQueryable
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 86</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Expression Trees nima — AST runtime'da
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >Expression&lt;Func&lt;T&gt;&gt; vs Func&lt;T&gt;</span
+                  >
+                  <span class="dtag h">Lambda → Expression tree</span>
+                  <span class="dtag">Expression.Body, Parameters</span>
+                  <span class="dtag">Compile() — back to delegate</span>
+                  <span class="dtag">sharplab.io'da ko'rish</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 87</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Expression yaratish — manual building
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Expression.Parameter</span>
+                  <span class="dtag h"
+                    >Expression.Property, Expression.Call</span
+                  >
+                  <span class="dtag">Expression.Lambda&lt;T&gt;</span>
+                  <span class="dtag">Expression.Equal, GreaterThan</span>
+                  <span class="dtag h">Expression.AndAlso, OrElse</span>
+                  <span class="dtag">Dynamic filter builder</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 88</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  ExpressionVisitor — tree o'zgartirish
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">ExpressionVisitor</span>
+                  <span class="dtag"
+                    >VisitBinary, VisitMember, VisitConstant</span
+                  >
+                  <span class="dtag h"
+                    >IQueryable — EF Core qanday ishlaydi</span
+                  >
+                  <span class="dtag">Expression → SQL translation</span>
+                </div>
+                <div class="day-note">
+                  📝 EF Core'ning Expression'ni SQL'ga aylantirish mexanizmini
+                  o'rganish
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 89</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Reflection.Emit — IL kodni runtime'da yozish
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >AssemblyBuilder, ModuleBuilder, TypeBuilder</span
+                  >
+                  <span class="dtag h">ILGenerator — OpCodes</span>
+                  <span class="dtag">Dynamic proxy yaratish</span>
+                  <span class="dtag warn"
+                    >Performance: Emit vs Source Generators</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 90</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  AOP — Aspect-Oriented Programming C#'da
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Proxy pattern bilan AOP</span>
+                  <span class="dtag">DispatchProxy</span>
+                  <span class="dtag h">Castle DynamicProxy</span>
+                  <span class="dtag">Logging, Caching, Validation aspect</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Dynamic query builder — Expression Trees
+                  bilan, EF Core IQueryable'ga beriladi
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 19</span>
+            <div class="week-info">
+              <div class="week-title">
+                Source Generators — compile-time code generation
+              </div>
+              <div class="week-sub">
+                Roslyn API, ISourceGenerator, Incremental generators, Analyzer
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 91</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Roslyn API — syntax tree, semantic model
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Roslyn compiler platform</span>
+                  <span class="dtag h">SyntaxTree, SyntaxNode</span>
+                  <span class="dtag">SemanticModel</span>
+                  <span class="dtag">CSharpSyntaxWalker</span>
+                  <span class="dtag">Syntax visualizer</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 92</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  IIncrementalGenerator — source generator yozish
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">IIncrementalGenerator</span>
+                  <span class="dtag h">SyntaxProvider</span>
+                  <span class="dtag">ForAttributeWithMetadataName</span>
+                  <span class="dtag">context.AddSource()</span>
+                  <span class="dtag h">IncrementalValueProvider</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 93</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Amaliy source generators — real use cases
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">ToString() generator</span>
+                  <span class="dtag h">Enum extension generator</span>
+                  <span class="dtag">INotifyPropertyChanged generator</span>
+                  <span class="dtag h">System.Text.Json source gen</span>
+                  <span class="dtag">LoggerMessage generator</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 94</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Roslyn Analyzers va Code Fixes</div>
+                <div class="day-tags">
+                  <span class="dtag h">DiagnosticAnalyzer</span>
+                  <span class="dtag h">CodeFixProvider</span>
+                  <span class="dtag">Custom diagnostic rules</span>
+                  <span class="dtag">.editorconfig bilan birga</span>
+                  <span class="dtag"
+                    >Analyzer testing (Microsoft.CodeAnalysis.Testing)</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 95</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  T4 Templates, CodeDom — legacy va zamonaviy taqqoslash
+                </div>
+                <div class="day-tags">
+                  <span class="dtag">T4 Text Templates</span>
+                  <span class="dtag">CodeDom (legacy)</span>
+                  <span class="dtag h"
+                    >Source Gen vs T4 vs Reflection.Emit</span
+                  >
+                  <span class="dtag warn">Qachon qaysi texnologiya?</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: [AutoToString] source generator — barcha
+                  property'larni ToString()'ga qo'shadi, null-safe
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 20</span>
+            <div class="week-info">
+              <div class="week-title">
+                5-oy yakuniy loyiha — Mini ORM Framework
+              </div>
+              <div class="week-sub">
+                Reflection + Expression Trees + Source Generator birga
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 96</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Mini ORM arxitekturasi — [Table], [Column], [PrimaryKey]
+                  attributes
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Custom ORM attributes</span>
+                  <span class="dtag"
+                    >Reflection bilan table/column mapping</span
+                  >
+                  <span class="dtag">SQL generation</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 97</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  CRUD operatsiyalar — generic methods
+                </div>
+                <div class="day-tags">
+                  <span class="dtag"
+                    >Insert&lt;T&gt;, Update&lt;T&gt;, Delete&lt;T&gt;</span
+                  >
+                  <span class="dtag h">GetById&lt;T&gt;(id)</span>
+                  <span class="dtag">Dapper bilan integratsiya</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 98</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Query builder — Expression Trees bilan
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Where(x => x.Age > 18) → SQL WHERE</span>
+                  <span class="dtag">Expression visitor → SQL translator</span>
+                  <span class="dtag">OrderBy, Take, Skip</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 99</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Source Generator bilan boilerplate kamaytirish
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Repository class auto-generation</span>
+                  <span class="dtag">Mapping code generation</span>
+                  <span class="dtag">Compile-time SQL validation</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 100</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">5-oy yakuniy loyiha taqdimoti</div>
+                <div class="day-tags">
+                  <span class="dtag h">LOYIHA TAQDIMOTI</span>
+                </div>
+                <div class="day-note project">
+                  🏆 100-dars! Mini ORM framework taqdimoti — Dapper darajasida
+                  ishlaydi, EF Core kabi expression query, o'z source
+                  generator'i bilan. GitHub'ga publish.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════
+     6-OY: DESIGN PATTERNS + PERFORMANCE + PRO LOYIHA
+═══════════════════════════════════════════════════ -->
+      <section
+        class="phase-block"
+        id="m6"
+        style="--pc: var(--c6); --pc-bg: var(--c6b)"
+      >
+        <div class="phase-header">
+          <div>
+            <div class="phase-label">6-OY · HAFTA 21–24 · 40 SOAT</div>
+            <div class="phase-title">
+              23 GoF Design Patterns,<br />Performance Engineering &amp; PRO
+              Loyiha
+            </div>
+            <div class="phase-meta">
+              <span>📅 <strong>4 hafta · 20 kun</strong></span>
+              <span>⏱ <strong>40 soat</strong></span>
+              <span>🎯 <strong>Senior / Architect daraja</strong></span>
+            </div>
+            <div class="phase-chips">
+              <span class="chip hot">Creational (5 pattern)</span>
+              <span class="chip hot">Structural (7 pattern)</span>
+              <span class="chip hot">Behavioral (11 pattern)</span>
+              <span class="chip hot">BenchmarkDotNet pro</span>
+              <span class="chip hot">dotnet-trace / PerfView</span>
+              <span class="chip hot">Memory optimization</span>
+              <span class="chip">Anti-patterns</span>
+              <span class="chip">Code review skills</span>
+              <span class="chip">Architecture decisions</span>
+              <span class="chip">Interview prep</span>
+            </div>
+          </div>
+          <div class="phase-goal-box">
+            <div class="goal-label">Oy maqsadi</div>
+            <div class="goal-text">
+              Barcha 23 GoF design patternlarni amaliyotda bilish.
+              Production-grade performance engineering. Kurs yakunida
+              portfolio-ready loyiha.
+            </div>
+            <div class="goal-outcome">
+              <strong>Natija:</strong> C# bo'yicha Senior Interview'ni ishonch
+              bilan o'tish. Har qanday arxitektura muammosiga pattern bilan
+              javob bera olish.
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block open">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 21</span>
+            <div class="week-info">
+              <div class="week-title">
+                Creational Patterns (5 ta) — to'liq amaliyot
+              </div>
+              <div class="week-sub">
+                Singleton, Factory Method, Abstract Factory, Builder, Prototype
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 101</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Singleton — barcha variantlari va muammolari
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Naive Singleton</span>
+                  <span class="dtag h">Thread-safe Singleton (lock)</span>
+                  <span class="dtag h">Lazy&lt;T&gt; Singleton</span>
+                  <span class="dtag">Static Singleton</span>
+                  <span class="dtag warn"
+                    >Singleton — testability muammosi</span
+                  >
+                  <span class="dtag warn"
+                    >Singleton vs DI Singleton — farqi</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 102</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Factory Method va Abstract Factory</div>
+                <div class="day-tags">
+                  <span class="dtag h">Factory Method</span>
+                  <span class="dtag h">Abstract Factory</span>
+                  <span class="dtag">Simple Factory (helper)</span>
+                  <span class="dtag h"
+                    >Real misol: DB Provider factory (SQL/Postgres/Oracle)</span
+                  >
+                  <span class="dtag">UI theme factory (Dark/Light)</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 103</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Builder — fluent API, method chaining
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Classic Builder</span>
+                  <span class="dtag h">Fluent Builder</span>
+                  <span class="dtag">Step Builder (type-safe)</span>
+                  <span class="dtag h"
+                    >Real misol: HTTP Request builder, Query builder</span
+                  >
+                  <span class="dtag warn"
+                    >Builder vs Constructor — qachon nima?</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 104</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Prototype va Object Pool pattern</div>
+                <div class="day-tags">
+                  <span class="dtag h">Prototype — IClonable vs manual</span>
+                  <span class="dtag">Deep vs Shallow copy</span>
+                  <span class="dtag h">Object Pool pattern</span>
+                  <span class="dtag">Microsoft.Extensions.ObjectPool</span>
+                  <span class="dtag">Real misol: DB Connection Pool</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 105</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Creational patternlar — qachon qaysi? Taqqoslash.
+                </div>
+                <div class="day-tags">
+                  <span class="dtag"
+                    >Decision tree — Singleton/Factory/Builder/Prototype</span
+                  >
+                  <span class="dtag h"
+                    >Anti-pattern: God Object, Magic Singleton</span
+                  >
+                  <span class="dtag"
+                    >Real codebase: ASP.NET Core'da bu patternlar qayerda?</span
+                  >
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Notification System — Abstract Factory
+                  (Email/SMS/Push factory), Builder (Notification builder),
+                  Object Pool (connection pool)
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 22</span>
+            <div class="week-info">
+              <div class="week-title">
+                Structural Patterns (7 ta) — to'liq amaliyot
+              </div>
+              <div class="week-sub">
+                Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 106</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Adapter va Bridge</div>
+                <div class="day-tags">
+                  <span class="dtag h">Adapter — interface moslashtirish</span>
+                  <span class="dtag">Object Adapter vs Class Adapter</span>
+                  <span class="dtag h"
+                    >Real: legacy API → modern interface</span
+                  >
+                  <span class="dtag h"
+                    >Bridge — abstraction va implementation ajratish</span
+                  >
+                  <span class="dtag">Real: cross-platform rendering</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 107</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Composite va Decorator</div>
+                <div class="day-tags">
+                  <span class="dtag h">Composite — tree structures</span>
+                  <span class="dtag h"
+                    >Real: file system, UI component tree</span
+                  >
+                  <span class="dtag h"
+                    >Decorator — dynamic behavior qo'shish</span
+                  >
+                  <span class="dtag"
+                    >Real: Stream decorators (Compression, Encryption)</span
+                  >
+                  <span class="dtag"
+                    >ASP.NET Core Middleware — Decorator pattern</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 108</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Facade va Flyweight</div>
+                <div class="day-tags">
+                  <span class="dtag h">Facade — murakkablikni yashirish</span>
+                  <span class="dtag">Real: subsystem wrapper</span>
+                  <span class="dtag h"
+                    >Flyweight — shared state, memory optimization</span
+                  >
+                  <span class="dtag"
+                    >Real: string intern, font cache, game objects</span
+                  >
+                  <span class="dtag warn"
+                    >Flyweight vs Object Pool — farqi</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 109</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Proxy — barcha turlari</div>
+                <div class="day-tags">
+                  <span class="dtag h">Virtual Proxy (lazy init)</span>
+                  <span class="dtag h">Protection Proxy (access control)</span>
+                  <span class="dtag h">Remote Proxy (gRPC, WCF)</span>
+                  <span class="dtag h">Caching Proxy</span>
+                  <span class="dtag">DispatchProxy — dynamic proxy</span>
+                  <span class="dtag">Castle DynamicProxy</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 110</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Structural patternlar ASP.NET Core'da
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >Middleware = Decorator + Chain of Responsibility</span
+                  >
+                  <span class="dtag">IHttpClientFactory = Proxy + Pool</span>
+                  <span class="dtag">DbContext = Facade</span>
+                  <span class="dtag"
+                    >HttpClient handler pipeline = Decorator</span
+                  >
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Caching + Logging Proxy — DispatchProxy
+                  bilan, har qanday interfeys uchun ishlaydi
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 23</span>
+            <div class="week-info">
+              <div class="week-title">
+                Behavioral Patterns (11 ta) — to'liq amaliyot
+              </div>
+              <div class="week-sub">
+                Chain of Resp, Command, Iterator, Mediator, Memento, Observer,
+                State, Strategy, Template, Visitor, Interpreter
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 111</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Chain of Responsibility, Command, Iterator
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >Chain of Responsibility — handler zanjiri</span
+                  >
+                  <span class="dtag"
+                    >Real: Middleware pipeline, validation chain</span
+                  >
+                  <span class="dtag h"
+                    >Command — action encapsulation, undo/redo</span
+                  >
+                  <span class="dtag"
+                    >Real: text editor undo, transaction log</span
+                  >
+                  <span class="dtag h">Iterator — IEnumerable internal</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 112</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Mediator, Memento, Observer</div>
+                <div class="day-tags">
+                  <span class="dtag h">Mediator — MediatR pattern</span>
+                  <span class="dtag">Real: CQRS, event bus</span>
+                  <span class="dtag h">Memento — state snapshot, undo</span>
+                  <span class="dtag h">Observer — event system</span>
+                  <span class="dtag"
+                    >Real: INotifyPropertyChanged, EventAggregator</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 113</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">State, Strategy, Template Method</div>
+                <div class="day-tags">
+                  <span class="dtag h">State — FSM (Finite State Machine)</span>
+                  <span class="dtag"
+                    >Real: Order status machine, traffic light</span
+                  >
+                  <span class="dtag h">Strategy — algorithm switching</span>
+                  <span class="dtag">Real: sorting, payment processing</span>
+                  <span class="dtag h"
+                    >Template Method — algorithm skeleton</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 114</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Visitor, Interpreter va Pattern combinations
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">Visitor — double dispatch</span>
+                  <span class="dtag"
+                    >Real: AST traversal, Expression visitor</span
+                  >
+                  <span class="dtag h">Interpreter — mini DSL</span>
+                  <span class="dtag">Real: regex, LINQ query language</span>
+                  <span class="dtag h"
+                    >Pattern combinations — real architecture</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 115</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Anti-patterns — nima qilmaslik kerak
+                </div>
+                <div class="day-tags">
+                  <span class="dtag warn">God Object / God Class</span>
+                  <span class="dtag warn">Spaghetti Code</span>
+                  <span class="dtag warn"
+                    >Golden Hammer (har yerda bir pattern)</span
+                  >
+                  <span class="dtag warn">Premature Optimization</span>
+                  <span class="dtag warn">Cargo Cult Programming</span>
+                  <span class="dtag warn">Over-engineering</span>
+                </div>
+                <div class="day-note project">
+                  🔨 Hafta loyiha: Order processing system — Strategy(payment),
+                  State(order status), Command(undo/redo),
+                  Observer(notifications)
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-block">
+          <div class="week-header" onclick="toggle(this)">
+            <span class="week-num">HAFTA 24</span>
+            <div class="week-info">
+              <div class="week-title">
+                🏆 YAKUNIY HAFTA — PRO Loyiha + Graduation
+              </div>
+              <div class="week-sub">
+                Performance engineering, Portfolio, Interview prep, Sertifikat
+              </div>
+            </div>
+            <span class="week-hours">10 soat</span>
+            <span class="week-arrow">▼</span>
+          </div>
+          <div class="week-days">
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">DU</div>
+                <div class="day-num">Kun 116</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Performance engineering — profiling va optimizatsiya
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">BenchmarkDotNet — advanced</span>
+                  <span class="dtag">MemoryDiagnoser, EventPipeProfiler</span>
+                  <span class="dtag h">dotnet-trace collect + analyze</span>
+                  <span class="dtag">PerfView flamegraph</span>
+                  <span class="dtag">Hot path topish va optimizatsiya</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">SE</div>
+                <div class="day-num">Kun 117</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Yakuniy loyiha: C# Framework/Library
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h"
+                    >Validation Framework (FluentValidation kabi)</span
+                  >
+                  <span class="dtag">yoki Mini Event Bus</span>
+                  <span class="dtag">yoki Result&lt;T&gt; monad library</span>
+                  <span class="dtag">yoki Configuration library</span>
+                  <span class="dtag h">NuGet package sifatida</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">CH</div>
+                <div class="day-num">Kun 118</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  Loyihaga Unit tests, XML docs, README
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">xUnit tests — 80%+ coverage</span>
+                  <span class="dtag">XML documentation comments</span>
+                  <span class="dtag h">GitHub README — professional</span>
+                  <span class="dtag">NuGet.org'ga publish</span>
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">PA</div>
+                <div class="day-num">Kun 119</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">Senior C# Interview tayyorgarligi</div>
+                <div class="day-tags">
+                  <span class="dtag h">CLR, GC, Memory savollari</span>
+                  <span class="dtag h">async/await, deadlock savollari</span>
+                  <span class="dtag h">Design patterns — qachon qaysi?</span>
+                  <span class="dtag">SOLID, DRY, YAGNI, KISS</span>
+                  <span class="dtag h"
+                    >Live coding: pattern implement qilish</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="day-row">
+              <div class="day-side">
+                <div class="day-name">JU</div>
+                <div class="day-num">Kun 120</div>
+              </div>
+              <div class="day-body">
+                <div class="day-topic">
+                  🎓 YAKUNIY TAQDIMOT — Sertifikat marosimi
+                </div>
+                <div class="day-tags">
+                  <span class="dtag h">NuGet library taqdimoti</span>
+                  <span class="dtag h">6 oylik yo'l sharhi</span>
+                  <span class="dtag h">Sertifikat topshirish</span>
+                  <span class="dtag">Keyingi qadam: ASP.NET Core Web API</span>
+                </div>
+                <div class="day-note project">
+                  🏆 TABRIKLAYMIZ! 120 kun · 240 soat · 6 ta yirik loyiha · 1 ta
+                  NuGet library. Siz endi C# PRO darajasida dasturchiasiz.
+                  Keyingi bosqich: ASP.NET Core Web API mukammal!
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="csharp-pro.js"></script>
+  </body>
+</html>
